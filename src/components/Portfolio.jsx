@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import SectionTitle from "./SectionTitle.jsx";
 import { portfolioFilters, sectionIntro } from "../data/siteData.js";
 
-const STRAPI_URL = "http://localhost:1337";
+const STRAPI_URL = import.meta.env.VITE_STRAPI_URL || "http://localhost:1337";
 
 // Strapi gives a relative url like /uploads/photo.jpg
 const imageUrl = (img) =>
